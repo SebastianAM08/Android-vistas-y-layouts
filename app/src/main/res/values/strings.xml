@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Android 2 - Vistas y Layouts</string>
+    <string name="menu_titulo">Ejercicios de Vistas y Layouts (PDF 2)</string>
+    <string name="btn_ej1">Ejercicio 1: Switching Between Activities</string>
+    <string name="btn_ej2">Ejercicio 2: Proyecto012 (Sitio web)</string>
+    <string name="btn_ej3">Ejercicio 3: Escribe tu nombre</string>
+    <string name="btn_ej4">Ejercicio 4: Teclado numérico</string>
+    <string name="btn_ej5">Ejercicio 5: TopQuiz</string>
+    <string name="btn_ej6">Ejercicio 6: Two Activities</string>
+    <string name="btn_ej7">Ejercicio 7: My Application (Controles)</string>
+    <string name="btn_ej8">Ejercicio 8: Pantalla Home</string>
+</resources>
